@@ -211,6 +211,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"corner-wall-gallery-ideas.md": {
+	id: "corner-wall-gallery-ideas.md";
+  slug: "corner-wall-gallery-ideas";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "decorative-plate-wall-ideas.md": {
 	id: "decorative-plate-wall-ideas.md";
   slug: "decorative-plate-wall-ideas";
@@ -291,6 +298,13 @@ declare module 'astro:content' {
 "olive-green-living-room-ideas.md": {
 	id: "olive-green-living-room-ideas.md";
   slug: "olive-green-living-room-ideas";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"reading-nook-ideas-small-spaces.md": {
+	id: "reading-nook-ideas-small-spaces.md";
+  slug: "reading-nook-ideas-small-spaces";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
